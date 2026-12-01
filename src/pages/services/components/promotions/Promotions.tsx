@@ -15,7 +15,7 @@ export const Promotions: React.FC = () => {
     },
     {
       preDiscount: "",
-      discount: 10,
+      discount: 20,
       postDiscount: "",
       preDescription: "",
       description: "Contratando 5 o más producciones",
@@ -31,10 +31,10 @@ export const Promotions: React.FC = () => {
     },
     {
       preDiscount: "",
-      discount: 10,
+      discount: 20,
       postDiscount: "",
       preDescription: "",
-      description: "Producciones en días nublados",
+      description: "Seteo de rodajes en días completamente nublados",
       postDescription: "%OFF",
     },
   ];

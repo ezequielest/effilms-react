@@ -59,10 +59,10 @@ const extras = [
 ];
 
 const packs = [
-  { credits: 30, price: "$375.000" },
-  { credits: 50, price: "$580.000" },
+  { credits: 40, price: "$378.000" },
+  { credits: 60, price: "$580.000" },
   { credits: 100, price: "$1.090.000" },
-  { credits: 150, price: "$1.580.000", featured: true },
+  { credits: 150, price: "AGOTADO", featured: true, soldout: true },
 ];
 
 const FlexSystem = () => {
@@ -189,10 +189,12 @@ const FlexSystem = () => {
 
               <div className="pack-price">{pack.price}</div>
 
-              <a href={'https://api.whatsapp.com/send?phone=542236674588&text=Hola! Estoy interesado en adquirir el pack flexible n° ' + i}
+              {!pack.soldout &&
+              (              <a href={'https://api.whatsapp.com/send?phone=542236674588&text=Hola! Estoy interesado en adquirir el pack flexible n° ' + i}
                       target="_blank">
                 SOLICITAR PLAN ↗
-              </a>
+              </a>)
+              }
             </article>
           ))}
         </div>

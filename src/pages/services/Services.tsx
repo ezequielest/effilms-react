@@ -27,7 +27,7 @@ export const Services: React.FC = () => {
         title={"ALCANZAR TUS OBJETIVOS"}
         preTitle={"A continuación te presentamos nuestras propuestas para que puedas"}
         hasSubtitle={true}
-        subtitleFirstline={"VALORES VIGENTES DESDE EL 1 DE NOVIEMBRE DE 2026"}
+        subtitleFirstline={"VALORES VIGENTES DESDE EL 1 DE DICIEMBRE DE 2026"}
         subtitleSecondLine={""}
       />
       <ServiceType />

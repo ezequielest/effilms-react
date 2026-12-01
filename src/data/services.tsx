@@ -23,29 +23,29 @@ export const servicesArray: Array<IServices> = [
       {
         isBasePrise: true,
         maxM2: 100,
-        value: 110000,
+        value: 125000,
       },
       {
         isBasePrise: false,
         maxM2: 200,
-        value: 130000,
+        value: 145000,
       },
       {
         isBasePrise: false,
         maxM2: 400,
-        value: 160000,
+        value: 175000,
       },
     ],
     aditionals: [
       {
         type: ADITIONALS.BROKER,
         hours: 0.3,
-        price: 30000,
+        price: 35000,
       },
       {
         type: ADITIONALS.MODEL,
         hours: 0.3,
-        price: 20000,
+        price: 25000,
       },
     ],
     isHighlighted: false,
@@ -72,17 +72,17 @@ export const servicesArray: Array<IServices> = [
       {
         isBasePrise: false,
         maxM2: 100,
-        value: 50000,
-      },
-      {
-        isBasePrise: false,
-        maxM2: 200,
         value: 60000,
       },
       {
         isBasePrise: false,
+        maxM2: 200,
+        value:75000,
+      },
+      {
+        isBasePrise: false,
         maxM2: 400,
-        value: 70000,
+        value: 85000,
       },
     ],
     aditionals: [
@@ -116,17 +116,17 @@ export const servicesArray: Array<IServices> = [
       {
         isBasePrise: false,
         maxM2: 50,
-        value: 140000,
+        value: 155000,
       },
       {
         isBasePrise: false,
         maxM2: 100,
-        value: 160000,
+        value: 175000,
       },
       {
         isBasePrise: true,
         maxM2: 200,
-        value: 190000,
+        value: 205000,
       },
     ],
     aditionals: [
@@ -137,12 +137,12 @@ export const servicesArray: Array<IServices> = [
     },*/ {
         type: ADITIONALS.BROKER,
         hours: 0.25,
-        price: 30000,
+        price: 35000,
       },
       {
         type: ADITIONALS.MODEL,
         hours: 0.25,
-        price: 20000,
+        price: 25000,
       },
     ],
     isHighlighted: false,
@@ -169,39 +169,39 @@ export const servicesArray: Array<IServices> = [
       {
         isBasePrise: true,
         maxM2: 100,
-        value: 200000,
+        value: 210000,
       },
       {
         isBasePrise: false,
         maxM2: 200,
-        value: 230000,
+        value: 240000,
       },
       {
         isBasePrise: false,
         maxM2: 400,
-        value: 250000,
+        value: 260000,
       },
     ],
     aditionals: [
       {
         type: ADITIONALS.DRON,
         hours: 0.15,
-        price: 90000,
+        price: 100000,
       },
       {
         type: ADITIONALS.BROKER,
         hours: 0.3,
-        price: 40000,
+        price: 45000,
       },
       {
         type: ADITIONALS.MODEL,
         hours: 0.3,
-        price: 30000,
+        price: 35000,
       },
       {
         type: ADITIONALS.IA,
         hours: 0,
-        price: 60000,
+        price: 70000,
       },
     ],
     isHighlighted: false,
@@ -228,24 +228,24 @@ export const servicesArray: Array<IServices> = [
       {
         isBasePrise: false,
         maxM2: 100,
-        value: 80000,
+        value: 90000,
       },
       {
         isBasePrise: false,
         maxM2: 200,
-        value: 100000,
+        value: 110000,
       },
       {
         isBasePrise: false,
         maxM2: 400,
-        value: 130000,
+        value: 140000,
       },
     ],
     aditionals: [
       {
         type: ADITIONALS.DRON,
         hours: 0.3,
-        price: 900000,
+        price: 100000,
       },
     ],
     isHighlighted: false,
@@ -273,39 +273,39 @@ export const servicesArray: Array<IServices> = [
       {
         isBasePrise: false,
         maxM2: 100,
-        value: 250000,
+        value: 290000,
       },
       {
         isBasePrise: false,
         maxM2: 200,
-        value: 270000,
+        value: 310000,
       },
       {
         isBasePrise: true,
         maxM2: 400,
-        value: 290000,
+        value: 330000,
       },
     ],
     aditionals: [
       {
         type: ADITIONALS.DRON,
         hours: 0.15,
-        price: 90000,
+        price: 100000,
       },
       {
         type: ADITIONALS.BROKER,
         hours: 0.3,
-        price: 40000,
+        price: 45000,
       },
       {
         type: ADITIONALS.MODEL,
         hours: 0.3,
-        price: 30000,
+        price: 35000,
       },
       {
         type: ADITIONALS.IA,
         hours: 0,
-        price: 60000,
+        price: 70000,
       },
     ],
     isHighlighted: false,
@@ -333,24 +333,24 @@ export const servicesArray: Array<IServices> = [
       {
         isBasePrise: true,
         maxM2: 200,
-        value: 340000,
+        value: 410000,
       },
       {
         isBasePrise: false,
         maxM2: 400,
-        value: 360000,
+        value: 430000,
       },
       {
         isBasePrise: false,
         maxM2: 600,
-        value: 380000,
+        value: 450000,
       },
     ],
     aditionals: [
       {
         type: ADITIONALS.DRON,
         hours: 0.5,
-        price: 150000,
+        price: 100000,
       },
       {
         type: ADITIONALS.BROKER,
@@ -365,12 +365,12 @@ export const servicesArray: Array<IServices> = [
       {
         type: ADITIONALS.CONTENT,
         hours: 1.0,
-        price: 60000,
+        price: 250000,
       },
       {
         type: ADITIONALS.IA,
         hours: 0,
-        price: 60000,
+        price: 90000,
       },
     ],
     isHighlighted: false,
@@ -403,12 +403,12 @@ export const servicesArray: Array<IServices> = [
       {
         isBasePrise: true,
         maxM2: 400,
-        value: 110000,
+        value: 120000,
       },
       {
         isBasePrise: false,
         maxM2: 600,
-        value: 130000,
+        value: 140000,
       },
     ],
     aditionals: [
@@ -443,24 +443,24 @@ export const servicesArray: Array<IServices> = [
       {
         isBasePrise: false,
         maxM2: 200,
-        value: 440000,
+        value: 500000,
       },
       {
         isBasePrise: false,
         maxM2: 400,
-        value: 490000,
+        value: 520000,
       },
       {
         isBasePrise: false,
         maxM2: 600,
-        value: 590000,
+        value: 540000,
       },
     ],
     aditionals: [
       {
         type: ADITIONALS.DRON,
         hours: 0.5,
-        price: 120000,
+        price: 100000,
       },
       {
         type: ADITIONALS.BROKER,
@@ -475,12 +475,12 @@ export const servicesArray: Array<IServices> = [
       {
         type: ADITIONALS.CONTENT,
         hours: 1,
-        price: 60000,
+        price: 250000,
       },
       {
         type: ADITIONALS.IA,
         hours: 0,
-        price: 80000,
+        price: 90000,
       },
     ],
     isHighlighted: false,

@@ -6,26 +6,27 @@ const Plan6m: React.FC = () => {
     {
       title: "INICIAL",
       items: [
-        { months: "6", price: "$145.000.-" },
-        { months: "12", price: "$270.000.-" },
-        { months: "18", price: "$385.000.-" },
-        { months: "24", price: "$490.000.-" },
+        { months: "6", price: "AGOTADO" },
+        { months: "12", price: "AGOTADO" },
+        { months: "18", price: "AGOTADO" },
+        { months: "24", price: "AGOTADO" },
       ],
     },
     {
       title: "ESTANDAR",
       items: [
-        { months: "6", price: "$310.000.-" },
-        { months: "12", price: "$600.000.-" },
-        { months: "18", price: "$870.000.-" },
-        { months: "24", price: "$1120.000.-" },
+        { months: "6", price: "$340.000.-" },
+        { months: "12", price: "$620.000.-" },
+        { months: "18", price: "AGOTADO" },
+        { months: "24", price: "AGOTADO" },
       ],
     },
     {
       title: "PREMIUM",
       items: [
-        { months: "6", price: "$540.000.-" },
-        { months: "12", price: "$1060.000.-" },
+        { months: "6", price: "$630.000.-" },
+        { months: "12", price: "AGOTADO" },
+        /*{ months: "12", price: "$1200.000.-" },*/
       ],
     },
   ];
